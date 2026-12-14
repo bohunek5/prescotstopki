@@ -1,8 +1,8 @@
-PRESCOT — stopki: produkcja 7Y i targi Retail
+PRESCOT — stopki: świąteczna 2026, produkcja 7Y i targi Retail
 
-Otwórz START.html i podaj hasło do panelu. Wybierz osobę lub dział i wariant: Stopka produkcja 7Y albo Stopka targi Retail.
+Otwórz START.html i podaj hasło do panelu. Wybierz osobę lub dział i wariant: Stopka świąteczna 2026, Stopka produkcja 7Y albo Stopka targi Retail.
 Jeśli masz kilka skrzynek, wybierz adres e-mail nad przyciskami wariantów.
-Kopiuj stopkę — podpis z formatowaniem do ustawień poczty.
-Pobierz HTML — plik do sygnaturki w Thunderbirdzie.
+Gmail / Outlook / Apple Mail: kliknij Kopiuj stopkę i wklej w ustawieniach podpisu.
+Thunderbird: kliknij Pobierz HTML i wskaż plik w Konfiguracji kont -> Sygnaturka -> Używaj treści z pliku.
 Stopka Karola wymaga dodatkowego hasła.
-Stare odnośniki prowadzą do aktualnego panelu. Obrazy pobierają się przez internet.
+Stare odnośniki prowadzą do aktualnego panelu. Obrazy i animacja GIF pobierają się przez HTTPS.

@@ -1,5 +1,5 @@
-# PRESCOT — stopki zespołu
+# PRESCOT — Stopki e-mail zespołu
 
-[Panel stopek — produkcja 7Y i targi Retail](https://bohunek5.github.io/prescotstopki/Stopki-E-mail/)
+[Otwórz panel stopek (Święta 2026 / Produkcja 7Y / Retail)](https://bohunek5.github.io/prescotstopki/Stopki-E-mail/)
 
-Panel wymaga hasła globalnego. Stopka Karola zachowuje dodatkowe hasło. Starsze adresy HTML prowadzą do panelu. Dane podpisów są zaszyfrowane; stare podglądy i eksport danych kontaktowych zostały wycofane z bieżącej publikacji.
+Panel zawiera wszystkie skrzynki zespołu wraz z wariantem **Stopka świąteczna 2026** (animowany baner 3D PRESCOT LED), gotowym do 1-kliknięciowego kopiowania do Gmaila, Outlooka, Apple Mail oraz pobierania pliku HTML do Thunderbirda.
